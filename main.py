@@ -1,0 +1,8 @@
+my_tuple = ("apple", "banana", "cherry", "date")
+print("Tuple:")
+print(my_tuple)
+print(type(my_tuple))
+my_list = list(my_tuple)
+print("\n List:")
+print(my_list)
+print(type(my_list))
